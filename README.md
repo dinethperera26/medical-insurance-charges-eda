@@ -33,7 +33,6 @@ for download instructions.
 ## Repository structure
 
     notebooks/    EDA notebook
-    figures/      plots used in the report
     report/       final EDA report
     data/         dataset download instructions
 
